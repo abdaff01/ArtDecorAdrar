@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 280" role="img" aria-label="Art Decor Adrar">
+  <defs>
+    <linearGradient id="goldGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#ffd84d"/>
+      <stop offset="60%" stop-color="#f5b50a"/>
+      <stop offset="100%" stop-color="#c98a00"/>
+    </linearGradient>
+    <linearGradient id="trunkGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#ffd84d"/>
+      <stop offset="100%" stop-color="#c98a00"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Palm island base -->
+  <ellipse cx="240" cy="180" rx="60" ry="10" fill="url(#trunkGrad)"/>
+
+  <!-- Palm trunk -->
+  <path d="M232 180 Q236 110 240 60 Q244 110 248 180 Z" fill="url(#trunkGrad)"/>
+
+  <!-- Palm leaves -->
+  <path d="M240 60 Q180 50 150 20 Q190 60 235 65 Z" fill="#2d8f3f"/>
+  <path d="M240 60 Q235 10 250 -2 Q255 30 245 65 Z" fill="#1a3a8f"/>
+  <path d="M240 60 Q300 55 330 25 Q295 65 246 66 Z" fill="#6b3410"/>
+
+  <!-- Coconuts/dots -->
+  <circle cx="234" cy="58" r="3" fill="#c98a00"/>
+  <circle cx="248" cy="62" r="3" fill="#c98a00"/>
+
+  <!-- ART text -->
+  <text x="40" y="180" font-family="Georgia, 'Times New Roman', serif" font-weight="700" font-size="92" fill="url(#goldGrad)" font-style="italic">Art</text>
+
+  <!-- DECOR text -->
+  <text x="270" y="180" font-family="Georgia, 'Times New Roman', serif" font-weight="700" font-size="92" fill="url(#goldGrad)" font-style="italic">Decor</text>
+
+  <!-- Adrar subtitle -->
+  <text x="380" y="225" font-family="Georgia, serif" font-weight="600" font-size="32" fill="url(#goldGrad)" font-style="italic">Adrar</text>
+</svg>
